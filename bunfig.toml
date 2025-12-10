@@ -1,0 +1,6 @@
+workspace = true
+
+[install]
+peer = "prompt"
+
+

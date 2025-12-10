@@ -1,0 +1,22 @@
+{
+  "name": "flowstack",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Flowstack - workflow canvas and runtime inspired by Voiceflow and n8n",
+  "packageManager": "bun@1.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:console": "cd apps/console && bun dev",
+    "dev:playground": "cd apps/playground && bun dev",
+    "dev:api": "cd apps/api && bun start:dev",
+    "dev:worker": "cd apps/worker && bun start:dev",
+    "build": "bun run build:packages && bun run build:apps",
+    "build:packages": "bun run --filter ./packages/* build",
+    "build:apps": "bun run --filter ./apps/* build"
+  }
+}
+
+

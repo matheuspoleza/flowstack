@@ -1,0 +1,26 @@
+{
+  "name": "@flowstack/canvas-engine",
+  "version": "0.1.0",
+  "private": false,
+  "main": "src/index.tsx",
+  "types": "src/index.tsx",
+  "exports": {
+    ".": {
+      "types": "./src/index.tsx",
+      "import": "./src/index.tsx",
+      "require": "./src/index.tsx"
+    }
+  },
+  "scripts": {
+    "build": "bun build ./src/index.tsx --outdir ./dist --target=browser --sourcemap"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "dependencies": {
+    "@flowstack/domain": "workspace:*"
+  }
+}
+
+
